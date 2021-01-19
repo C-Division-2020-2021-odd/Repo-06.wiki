@@ -1,4 +1,16 @@
 # PERTINENT INFORMATION GATHERING
-## Automatic Launching Toys
-        . The convenience of use and effectiveness of the launching itself makes it a fantastic toys
+## Automatic Ball Launching Toys
+### History Of Toys   
+History of toys Objects with human and animal forms that may have been toys have been found in deposits from ancient Sumer dating to 2600 bce . The earliest-known written historical mention of a toy comes from about 500 bce in a Greek reference to yo-yos made from wood , metal , or painted terra-cotta.The origin of toys is prehistoric; dolls representing infants, animals, and soldiers, as well as representations of tools used by adults are readily found at archaeological sites. The origin of the word "toy" is unknown, but it is believed that it was first used in the 14th century. Toys are mainly made for children.
+    A toy is an item that is used in play, especially one designed for such use. It is mainly intended for use by children, though may also be marketed to adults under certain circumstances. Playing with toys can be an enjoyable means of training young children for life in society. Different materials like wood, clay, paper, and plastic are used to make toys. Many items are designed to serve as toys, but goods produced for other purposes can also be used. For instance, a small child may fold an ordinary piece of paper into an airplane shape and "fly it". Newer forms of toys include interactive 
+digital entertainment. Some toys are produced primarily as collectors' items and are intended for display only.
 
+## Automation
+In general usage, automation can be defined as a technology concerned with performing a process by means of programmed commands combined with automatic feedback control to ensure proper execution of the instructions. The resulting system is capable of operating without human intervention. The development of this technology has become increasingly dependent on the use of computers and computer-related technologies. Consequently, automated systems have become increasingly sophisticated and complex. Advanced systems represent a level of capability and performance that surpass in many ways the abilities of humans to accomplish the same activities.
+
+# Automatic Ball Launching Toys
+An automatic ball thrower is a device that launches  balls, usually tennis-sized, to a distance between 10 and 30 feet. An automatic launcher is a great way to keep kids or pets physically active and entertained.An automatic ball thrower for pets like dog shoots a ball to a set distance for your pup to fetch. The ball can then be picked up by the dog and dropped in the launcher to be thrown again. This cycle can be repeated for as long as your dog enjoys it or until the batteries need to be recharged.The IDOGMATE automatic ball launcher has a convenient and fun design that will entertain both the dog and the owner. The device works by feeding a small tennis ball into the hopper and then shooting it out for the dog to launch. It can be easily operated by the dogs and owners.
+
+## Types of ball launching Toys 
+![ball luanching](https://th.bing.com/th/id/OIP.w8KApLKoIY8JYXE8H3H4wAAAAA?pid=Api&w=150&h=150&c=7&dpr=1.5)
+![ball luancher](https://th.bing.com/th/id/OIP.6aKk0yF2fjBg1CU133Eq9wAAAA?pid=Api&w=156&h=156&c=7&dpr=1.5)
