@@ -1,20 +1,45 @@
-* ## ## # ### ****# PERTINENT INFORMATION GATHERING
+# PERTINENT INFORMATION GATHERING
 ## Automatic Launching Toys
 ### History Of Toys   
 History of toys Objects with human and animal forms that may have been toys have been found in deposits from ancient Sumer dating to 2600 bce . The earliest-known written historical mention of a toy comes from about 500 bce in a Greek reference to yo-yos made from wood , metal , or painted terra-cotta.The origin of toys is prehistoric; dolls representing infants, animals, and soldiers, as well as representations of tools used by adults are readily found at archaeological sites. The origin of the word "toy" is unknown, but it is believed that it was first used in the 14th century. Toys are mainly made for children.
     A toy is an item that is used in play, especially one designed for such use. It is mainly intended for use by children, though may also be marketed to adults under certain circumstances. Playing with toys can be an enjoyable means of training young children for life in society. Different materials like wood, clay, paper, and plastic are used to make toys. Many items are designed to serve as toys, but goods produced for other purposes can also be used. For instance, a small child may fold an ordinary piece of paper into an airplane shape and "fly it". Newer forms of toys include interactive 
 digital entertainment. Some toys are produced primarily as collectors' items and are intended for display only.
-
+## Automation
+An automaton is a relatively self-operating machine, or a machine or control mechanism designed to automatically follow a predetermined sequence of operations, or respond to predetermined instructions.[1] Some automata, such as bellstrikers in mechanical clocks, are designed to give the illusion to the casual observer that they are operating under their own power. Since long ago, the term is commonly associated with automated puppets that resemble moving humans or animals, built to impress and/or to entertain people.
 ## Automatic Mssile Luanching Toys
-### TRANSFORM FROM RACE CAR TO BATTLE MISSILE LAUNCHER: It’s a car! No, it’s a battle tank! Actually, it’s both! Tear up the asphalt then transform into a fearsome missile launcher in seconds and catch your enemy off guard!
+1. A missile launching toy comprising a body adapted to be held and twirled in a hand and having a cylindrical cavity, a rotatable member mounted in one end of said cavity, a counterweight integrally attached to but extending out of said cavity from and off-center to said rotatable member whereby twirling of said body in said hand will rotate said counterweight and said rotatable member, a longitudinally movable member mounted in said cavity above, and movable by, said rotating member, means for releasably mounting a missile in said other cavity end, means contacting said missile for storing energy created by movement of said movable member, and means for simultaneously releasing said missile and said stored energy whereby said missile is launched from said body.
+2. The toy of claim 1 wherein said movable member is a threaded extension of said rotatable member and is movable in a threaded portion of said cavity in said one end.
+3. The toy of claim 2 wherein said energy is stored in a compressible spring positioned above said threaded extension in said cavity and contacting a missile mounted in said other cavity end.
+4. The toy of claim 3 wherein said missible includes an enlarged finned head outside of said body, a long shaft attached to said head and extending into said other cavity end and contacting said spring, and a recess intermediate the missile shaft ends adapted to receive a releasable locking means to retain said missile in position while compressing said spring.
+5. The toy of claim 1 wherein said movable member is a non-rotatable piston with a circular cam surface facing and spring biased against a circular cam surface of said rotating member whereby rotation of said rotating member causes reciprocation of said piston.
+6. The toy of claim 5 wherein said reciprocating piston takes in air from the exterior on one stroke and compresses said air into a balloon on the reverse stroke to store said energy.
+7. The toy of claim 6 wherein said body has a male conical other end adapted to frictionally engage with a female conical surface .
+8. The toy of claim 7 with means to break said frictional engagement after compression of adequate air in said balloon.
+## Objectives Of Automatic Luanching Toys
+* It is an object of this invention to provide a simple hand toy that young children can use to launch missiles by merely placing the missile in the launcher and twirling the body of the toy
+* It is a further object to provide a toy, the use of which can be easily repeated while the hollow cylinder is held in the child's hands.
+* With these and other objects, the nature of which will be apparent, the invention will be more fully understood by reference to the drawings, the accompanying detailed description, and the appended claims.
+1. ## Automatic Mssile Luanching Car  
 * 10 DARTS TO LAUNCH YOUR ASSAULT: Ten darts are included for endless fun! Each dart is made of lightweight plastic and features a soft suction cup head for safety. Set up a target and practice your aim while stationary, or try hitting targets while driving for an added challenge!
 * CONTROL THE ACTION WITH THE EASY-TO-USE REMOTE: The dual joystick remote gives you total control over your transforming car! The transform button converts your car to missile launcher and back again in a matter of seconds, while built-in triggers let you fire away!
 * REAL RUBBER GRIP TIRES FOR ALL TERRAIN: The large rear tires feature real rubber grips for optimal traction! Trek across all kinds of terrain both indoors and outdoors, whether pavement, tile, carpet, and more
 * BATTERY POWERED – BRING IT ANYWHERE: The missile launcher’s battery-operated design means you can take it on the road anytime, anywhere! Race your friends outside, at the park, across the living room – turn any setting into a race track or battleground!
 ![car](https://cdn.shopify.com/s/files/1/0068/6135/7171/products/6000736_4_110x110@2x.jpg?v=1608199895)
-![luancher](https://th.bing.com/th/id/OIP.8PGkgDoTc6TBBKGZC52yLwHaD3?w=314&h=180&c=7&o=5&dpr=1.5&pid=1.7)      
-
-
-
-
-
+1. ## The RC Rapid Fire Rocket Launcher
+This is the remote controlled vehicle that obliterates enemy toy capabilities with impressive 10-missile fusillades fired from a movable turret.
+![Rc luancher](https://th.bing.com/th/id/OIP.dlSZKcKkFEZCeEWlBOSmBwAAAA?pid=Api&w=178&h=133&c=7&dpr=1.5)
+This is the remote controlled vehicle that obliterates enemy toy capabilities with impressive 10-missile fusillades fired from a movable turret. Whether bombarding enemy forts into submission or stopping toy soldier offensives cold, the launcher can fire its 4"-long foam missiles as individual spotting rounds to zero-in a target up to 15' away, or bury an enemy with an all-ordnance onslaught, accompanied by realistic launch sounds from its built-in speaker. It rolls up 30° inclines on realistic flexible tracks at your command from up to 30' away using the radio remote. Via the remote, its turret can be raised 45° and rotated left/right 350° while red flashing lights and the speaker asks “order, sir?” to indicate an imminent launch. Its rechargeable battery provides 20-minute battles from a four-hour charge using the included AC adapter. Includes 10 missiles. Requires six AA batteries. Ages 6 and up. 12 3/4" L x 6" W x 5 1/2" H. (3 lbs.)
+## Rc Helicoptor
+RC Helicopter, Missile Shooting Helicopter, 3.5CH RC Helicopter Shoots Missiles Launching Rc Shooter Helicopter with Gyro, RTF with Six Missiles Rapid fire RC Helicopter That Shoots
+![helicoptor](https://th.bing.com/th/id/OIP.rSIVtPZ93rMlZ8TTVvMzYAHaHa?pid=Api&w=178&h=178&c=7&dpr=1.5)
+* Coaxial structure with gyro helps the helicopter to maintain stability.3D omnidirectional flight, ascend / descend, forward / backward, turn left / turn right.
+* Airframe with LED lights, extra enjoyment to fly in the dark.Apply to indoor and outdoor flight, over length remote control distance.
+* It can shoot bullets, bring happiness to kids.Collocate rechargeable battery, for a longer flight time.
+* Automatic program function.Streamline design to reduce drag.
+* Flight battery: 1 x 3.7V 240mAh Li-poly battery ( Included ).
+## Toy Anti Aircraft Missile Launcher
+![automatic luancher](https://th.bing.com/th/id/OIP.VVqymDX14QzL9I_qJjTijgHaD-?pid=Api&w=178&h=95&c=7&dpr=1.5)
+* This toy anti aircraft missile launcher project features some basic control system that can be used in several applications. Considering a DIY heating component for ignition, the design itself is skillful and low cost.
+* This toy anti aircraft missile launcher project features some basic control system that can be used in several applications. Considering a DIY heating component for ignition, the design itself is skillful and low cost.
+* Toy anti aircraft missile launcher uses tactile switches that are wired to a corresponding metals. These metals are bolts or typical screws that are tapped to a small scale springs (both sides of the spring)  and it heats up after closing the switch. This setup on wirings, bolts, and springs are used particularly for the ignition process of the rocket that filled into the PVC pipes or the barrel of this toy anti aircraft missile launcher. The physical structure is comprised of some wood blocks rip into shape that serves as a platform for an azimuth movement and another wood block for PVC pipes barrel holder. The azimuth movement or simply panning left or right movement using a DC motor is managed by a DPDT switch.
+* This project is designed particularly as a toy anti aircraft missile launcher aims for scientific and entertaining purposes only. However, the components setup is also applicable on some development of consumer electronic products especially related to heating.
