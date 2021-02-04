@@ -1,5 +1,7 @@
+# 1 Why Automatic launching toys ?
 
-### Source for information on toys.
+Today if a toy is not automatic , then it's not worth being called a toy. And automatic launching toys provide an experience different from normal life and which only few toys can provide. You don't get bored playing with a self operating toy  very easily . After all , there are not many better toys to  play with even if you are sick of an automatic toy .Also they come in all shapes , sizes and variety . These toys are a wonder in the eyes of children , and a real life fantasy they get to live.  
+# 2 Source for information on toys.
 1. 1.UNICEF (Children psychology department)
 1. 2.Research institutions for technological toy innovations 
 1. 3.Government entities that regulate the trading of toys
@@ -7,17 +9,15 @@
 1. 5.
 
 
-###  Automatic Launching Toys
+# 3 Automatic Launching Toys
 
-###  History Of Toys   
+### 3.1 History Of Toys   
 The first toys were reportedly those with human and animal forms that may  have been found in deposits from ancient Sumer dating to 2600 bce . The earliest-known written historical mention of a toy comes from about 500 bce in a Greek reference to yo-yos made from wood , metal , or painted terra-cotta .The origin of toys is prehistoric; dolls representing infants, animals, and soldiers, as well as representations of tools used by adults are readily found at archaeological sites. The origin of the word "toy" is unknown, but it is believed that it was first used in the 14th century. 
-## Automation and toys
+### 3.2 Automation and toys
 
-An automation is a relatively self-operating machine, or a machine or control mechanism designed to automatically follow a predetermined sequence of  operations, or respond to predetermined instructions. The markets these days are filled with automatic toys .But the automation of toys are a relatively new event with .The first automatic car came into existence in the early 1950s .Lincoln Logs were among the first automated toys . The closest toys came   
-## Objectives Of Automatic Launching Toys
-* It is an object of this invention to provide a simple hand toy that young children can use to launch missiles by merely placing the missile in the launcher and twirling the body of the toy
-* It is a further object to provide a toy, the use of which can be easily repeated while the hollow cylinder is held in the child's hands.
-* With these and other objects, the nature of which will be apparent, the invention will be more fully understood by reference to the drawings, the accompanying detailed description, and the appended claims.
+An automation is a relatively self-operating machine, or a machine or control mechanism designed to automatically follow a predetermined sequence of  operations, or respond to predetermined instructions. The markets these days are filled with automatic toys .But the automation of toys are a relatively new event with .The first automatic car came into existence in the early 1950s .Lincoln Logs were among the first automated toys . The toys that came closest to an automated version were puppets .Since then the development in automation of toys have been astronomical and now automatic toys are the new normal.
+   
+#
 1. ## Automatic Missile Launching Car  
 * 10 DARTS TO LAUNCH YOUR ASSAULT: Ten darts are included for endless fun! Each dart is made of lightweight plastic and features a soft suction cup head for safety. Set up a target and practice your aim while stationary, or try hitting targets while driving for an added challenge!
 * CONTROL THE ACTION WITH THE EASY-TO-USE REMOTE: The dual joystick remote gives you total control over your transforming car! The transform button converts your car to missile launcher and back again in a matter of seconds, while built-in triggers let you fire away!
