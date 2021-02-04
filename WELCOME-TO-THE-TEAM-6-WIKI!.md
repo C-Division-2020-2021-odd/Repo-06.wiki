@@ -1,1 +1,0 @@
-# Where innovation meets passion. 
