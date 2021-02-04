@@ -2,7 +2,7 @@
 ![](https://images-na.ssl-images-amazon.com/images/I/61zIVyGT3OL._SX355_.jpg)                                    ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgFsicpopm7kZA6VYHhvDlrl7BM-40uYwD_w&usqp=CAU)
 
 
-Today if a toy is not automatic it isn't worthy to be called a toy. And automatic launching toys provide an experience different from normal life and which only few toys can provide. You don't get bored playing with a self operating toy  very easily . After all , there are not many better toys to  play with even if you are sick of an automatic toy .Also they come in all shapes , sizes and variety . These toys are a wonder in the eyes of children , and a real life fantasy they get to live.  
+Today if a toy is not automatic it isn't worthy to be called a toy. And automatic launching toys provide an experience different from normal life and which only few toys can provide. You don't get bored playing with a self operating toy  very easily . After all, there are not many better toys to  play with even if you are sick of an automatic toy .Also they come in all shapes , sizes and varieties . These toys are a wonder in the eyes of children , and a real life fantasy they get to live.  
 
 
 
