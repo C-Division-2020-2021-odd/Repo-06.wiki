@@ -47,7 +47,7 @@ An automation is a relatively self-operating machine, or a machine or control me
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXtR_v1wBX4BFOyB5pIT52COiGCEsgXhTyrA&usqp=CAU)               ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4U8eSSC1dTwwrxWprJQq9APq66Plo4KUBCg&usqp=CAU)
 
 Pets have become an integral part of ours life . We treat them as family. We keep them happy and they in turn make us happy. Therefore , it is important that they be up and running and keeping our homes cheerful. 
-These types of toys are easy to move and can be easily placed indoors or outdoors . They take up little , almost no space .And the toy is super easy to use .It launches a light ball ,and all dog has to do is pick the ball up and place it inside the toy back. The pet then receives a small treat from a hole below and relaunches the ball . The fun routine repeats all over again. 
+These types of toys are easy to move and can be easily placed indoors or outdoors . They take up little , almost no space .And the toy is super easy to use .It launches a light ball ,and all the dog has to do is pick the ball up and place it back inside the toy . The pet then receives a small treat from a hole below and the ball is relaunched . The fun routine repeats all over again. 
 
 ###     4.3.  The RC Rapid Fire Rocket Launcher
 This is the remote controlled vehicle that obliterates enemy toy capabilities with impressive 10-missile fusillades fired from a movable turret.
