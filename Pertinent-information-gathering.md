@@ -1,21 +1,19 @@
-##  PERTINENT INFORMATION GATHERING
-## Automatic Launching Toys
+
+### Source for information on toys.
+1. 1.UNICEF (Children psychology department)
+1. 2.Research institutions for technological toy innovations 
+1. 3.Government entities that regulate the trading of toys
+1. 4.Wikipedia .com
+1. 5.
+
+
+###  Automatic Launching Toys
 
 ###  History Of Toys   
-History of toys Objects with human and animal forms that may have been toys have been found in deposits from ancient Sumer dating to 2600 bce . The earliest-known written historical mention of a toy comes from about 500 bce in a Greek reference to yo-yos made from wood , metal , or painted terra-cotta .The origin of toys is prehistoric; dolls representing infants, animals, and soldiers, as well as representations of tools used by adults are readily found at archaeological sites. The origin of the word "toy" is unknown, but it is believed that it was first used in the 14th century. Toys are mainly made for children.
-    A toy is an item that is used in play, especially one designed for such use. It is mainly intended for use by children, though may also be marketed to adults under certain circumstances. Playing with toys can be an enjoyable means of training young children for life in society. Different materials like wood, clay, paper, and plastic are used to make toys. Many items are designed to serve as toys, but goods produced for other purposes can also be used. For instance, a small child may fold an ordinary piece of paper into an airplane shape and "fly it". Newer forms of toys include interactive 
-digital entertainment. Some toys are produced primarily as collectors' items and are intended for display only.
-## Automation
-An automaton is a relatively self-operating machine, or a machine or control mechanism designed to automatically follow a predetermined sequence of operations, or respond to predetermined instructions.[1] Some automata, such as bell-strikers in mechanical clocks, are designed to give the illusion to the casual observer that they are operating under their own power. Since long ago, the term is commonly associated with automated puppets that resemble moving humans or animals, built to impress and/or to entertain people.
-## Automatic Missile Launching Toys
-1. A missile launching toy comprising a body adapted to be held and twirled in a hand and having a cylindrical cavity, a rotatable member mounted in one end of said cavity, a counterweight integrally attached to but extending out of said cavity from and off-center to said rotatable member whereby twirling of said body in said hand will rotate said counterweight and said rotatable member, a longitudinally movable member mounted in said cavity above, and movable by, said rotating member, means for releasably mounting a missile in said other cavity end, means contacting said missile for storing energy created by movement of said movable member, and means for simultaneously releasing said missile and said stored energy whereby said missile is launched from said body.
-2. The toy of claim 1 wherein said movable member is a threaded extension of said rotatable member and is movable in a threaded portion of said cavity in said one end.
-3. The toy of claim 2 wherein said energy is stored in a compressible spring positioned above said threaded extension in said cavity and contacting a missile mounted in said other cavity end.
-4. The toy of claim 3 wherein said missiles includes an enlarged finned head outside of said body, a long shaft attached to said head and extending into said other cavity end and contacting said spring, and a recess intermediate the missile shaft ends adapted to receive a releasable locking means to retain said missile in position while compressing said spring.
-5. The toy of claim 1 wherein said movable member is a non-rotatable piston with a circular cam surface facing and spring biased against a circular cam surface of said rotating member whereby rotation of said rotating member causes reciprocation of said piston.
-6. The toy of claim 5 wherein said reciprocating piston takes in air from the exterior on one stroke and compresses said air into a balloon on the reverse stroke to store said energy.
-7. The toy of claim 6 wherein said body has a male conical other end adapted to frictionally engage with a female conical surface .
-8. The toy of claim 7 with means to break said frictional engagement after compression of adequate air in said balloon.
+The first toys were reportedly those with human and animal forms that may  have been found in deposits from ancient Sumer dating to 2600 bce . The earliest-known written historical mention of a toy comes from about 500 bce in a Greek reference to yo-yos made from wood , metal , or painted terra-cotta .The origin of toys is prehistoric; dolls representing infants, animals, and soldiers, as well as representations of tools used by adults are readily found at archaeological sites. The origin of the word "toy" is unknown, but it is believed that it was first used in the 14th century. 
+## Automation and toys
+
+An automation is a relatively self-operating machine, or a machine or control mechanism designed to automatically follow a predetermined sequence of  operations, or respond to predetermined instructions. The markets these days are filled with automatic toys .But the automation of toys are a relatively new event with .The first automatic car came into existence in the early 1950s .Lincoln Logs were among the first automated toys . The closest toys came   
 ## Objectives Of Automatic Launching Toys
 * It is an object of this invention to provide a simple hand toy that young children can use to launch missiles by merely placing the missile in the launcher and twirling the body of the toy
 * It is a further object to provide a toy, the use of which can be easily repeated while the hollow cylinder is held in the child's hands.
