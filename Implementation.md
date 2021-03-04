@@ -10,6 +10,9 @@
 |6|micro controller| Arduino mega|AT mega 2560|1|--|
 |7|indicator|--|Led disply| 1|--|
 |8|missiles|--|plastic made |5|--|
+
+# FLOW CHART
+
                                
-                         
+![flow chart](https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/flow%20chart%2044.jpeg)                         
             
