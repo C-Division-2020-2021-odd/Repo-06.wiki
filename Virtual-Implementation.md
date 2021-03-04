@@ -20,10 +20,12 @@
 
 
 # 3D MODEL
-## Assembled Model
+## 1.Assembled Model
 
-|Top view| Sde view|
+|Top view| Side view|
 |------|-------------------------|   
-|<img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(5).png?raw=true" width ="800">|    |
-                       
-            
+|<img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(5).png?raw=true" width ="1000">|  <img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(6).png?raw=true" width ="1000">  |
+ ### 2.Launcher
+  |Top view|Side view|    
+ |-------|---------|
+       |     
