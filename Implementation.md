@@ -14,5 +14,9 @@
 # FLOW CHART
 
                                
-![flow chart](https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/flow%20chart%2044.jpeg)                         
+![flow chart](https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/flow%20chart%2044.jpeg)  
+
+# CIRCUIT DIAGRAM
+
+![CIRCUIT](https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(5).png)                       
             
