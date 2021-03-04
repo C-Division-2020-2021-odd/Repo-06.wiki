@@ -2,8 +2,8 @@
 
 |SL.NO| Part name| material with which the part is made up of| specifications of the part| quantity required| fabrication process if required|
 |-----|----------|-------------------------------------------|---------------------------|-------------------|-------------------------------|
-|1|Reservoir|Acrylic sheet| Tough,high strength(20*20*30)cm|1|cutting and bending|
-|2|container|Acrylic sheet|(10*10*10)cm|4|cutting and bending|
+|1|Reservoir|Acrylic sheet| Tough,high strength(20x20x30)cm|1|cutting and bending|
+|2|container|Acrylic sheet|(10x10x10)cm|4|cutting and bending|
 |3|conveyor belt| rubber sheet|30cm long and 5cm width with high strength and rough surface|1|stiching|
 |4|DC geared motor| -- |12v,10rpm|4| --  |
 |5|micro servo motor|--|5gm-cm,360degree|1|--|
@@ -24,7 +24,7 @@
 
 # 1.Assembled Model
 
-|Top view    <img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(5).png?raw=true" width ="1000">|  Side view<img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(6).png?raw=true" width ="1000">  |
+|  Top view<img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(5).png?raw=true" width ="1000">|  Side view<img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(6).png?raw=true" width ="1000">  |
 |---------|-------------|
  ### 2.Launcher
   |Top view <img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(9).png?raw=true" width="600">|Side view <img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(11).png?raw=true" width="600">|    
