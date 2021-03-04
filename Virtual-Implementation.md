@@ -25,6 +25,6 @@
 |Top view    <img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(5).png?raw=true" width ="1000">|  Side view<img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(6).png?raw=true" width ="1000">  |
 |---------|-------------|
  ### 2.Launcher
-  |Top view <img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(9).png?raw=true" width="600">|Side view|    
+  |Top view <img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(9).png?raw=true" width="600">|Side view <img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(11).png?raw=true" width="600">|    
  |-------|---------|
             
