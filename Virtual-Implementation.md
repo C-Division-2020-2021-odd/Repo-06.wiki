@@ -18,5 +18,9 @@
 
 # CIRCUIT DIAGRAM
 
-![CIRCUIT](https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(5).png)                       
+![CIRCUIT](https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(5).png)  
+
+# 3D MODEL
+
+                       
             
