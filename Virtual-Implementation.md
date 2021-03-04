@@ -39,5 +39,5 @@
 
 ### 5.Others
 
-  |Servo motor<img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(13).png?raw=true" width="200">|Dc motor<img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(14).png?raw=true" width="200"> | Wheel| IR sensor|
+  |Servo motor<img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(13).png?raw=true" width="200">|Dc motor<img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(14).png?raw=true" width="200"> | Wheel <img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(15).png?raw=true" width="200">| IR sensor|
 |------|----|-------|------|
