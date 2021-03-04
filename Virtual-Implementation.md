@@ -36,3 +36,8 @@
 ### 4.Missile
 
    <img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(12).png?raw=true" width="500">
+
+### 5.Others
+
+  |Servo motor<img src="https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(13).png?raw=true" width="200">|Dc motor | Wheel| IR sensor|
+|------|----|-------|------|
