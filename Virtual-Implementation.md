@@ -19,8 +19,8 @@
 ![flow chart](https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/flow%20chart%2044.jpeg)  
 
 # CIRCUIT DIAGRAM
+![CIRCUIT diagram](https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(7).png)
 
-![CIRCUIT](https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(5).png)
 
 # 3D MODEL
 
