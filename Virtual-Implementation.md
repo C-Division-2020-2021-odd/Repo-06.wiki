@@ -10,6 +10,8 @@
 |6|micro controller| Arduino mega|AT mega 2560|1|--|
 |7|indicator|--|Led disply| 1|--|
 |8|missiles|--|plastic made |5|--|
+|9|IR sensor|--|--|1|--|
+|10|wires|--|insulated wires|20cm|--|
 
 # FLOW CHART
 
