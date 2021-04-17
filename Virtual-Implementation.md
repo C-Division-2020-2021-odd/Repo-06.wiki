@@ -35,6 +35,7 @@
 |Relay module| 160mA|5V| 
 
 Total current required by the components of 12V =2.98 A/h
+
 Total current required by the components of 5V = 1.69 A/h
 
 
