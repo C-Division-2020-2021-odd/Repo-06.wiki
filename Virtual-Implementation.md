@@ -26,6 +26,49 @@
 ![CIRCUIT diagram](https://github.com/C-Division-2020-2021-odd/Repo-06/blob/main/Screenshot%20(7).png)
 
 
+# Battery Sizing
+
+ |Components | Stall current |Voltage |
+|----------|------|--------|
+|DC motor | 600mA| 12V|
+|Arduino |100mA| 5V-12V|
+|Relay module| 160mA|5V| 
+
+Total current required by the components of 12V =2.98 A/h
+Total current required by the components of 5V = 1.69 A/h
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # 3D MODEL
 
 
